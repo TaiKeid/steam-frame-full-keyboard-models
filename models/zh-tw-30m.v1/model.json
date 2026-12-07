@@ -1,0 +1,25 @@
+{
+  "id": "zh-tw-30m",
+  "version": 1,
+  "language": "zh-Hant-TW",
+  "input_method": "zhuyin",
+  "precision": "Q8_0",
+  "weights": "zh-tw-30m.v1.q8_0.gguf",
+  "vocabulary": "vocab.json",
+  "reading_table": "reading-table.txt",
+  "settings": "settings.json",
+  "max_candidates": 5,
+  "parameters": 31876096,
+  "sha256": {
+    "LICENSE": "d83c1066d0eb7b414471eff4908a4aefc16204b87ef29feb7047c3d3b92f5916",
+    "MODEL_CARD.md": "409ddb139c22400c59a7767f33de3293216e5e3cb469d13b999882f9c66863a1",
+    "notices/ATTRIBUTIONS.md": "bce0a11ea257a71ef8524be8a459aab5d7d1b186de304feeb47e2262b2826b23",
+    "notices/MASSIVE-LICENSE.txt": "c2e6ea015269147de02117ebdd91f30ef09831251f5345fa8365273b1db1d435",
+    "notices/MASSIVE-NOTICE.md": "b90534ccd20c6f0e1e5239567af0d150496339542b75a15bfbc3e1e737593ddb",
+    "reading-table-LICENSE.txt": "f7535859a29614f35c3f2f8a59ada4615fc5c43b29fe6972334b082e5c33aced",
+    "reading-table.txt": "0deae7b7c1dcde1d7a30d139e7068543e0c0e7112e944b63eb52947bca1db7ac",
+    "settings.json": "40c218108f715e90c50fabf5c36fe54cc6189ca1e495bdb2fee77fa486e05e28",
+    "vocab.json": "cc015a6b100dcc00997f272965c6e405b4ffb3ffca69f5caf0fefa94d23ef1b6",
+    "zh-tw-30m.v1.q8_0.gguf": "53086250e33993a449d432ad96fe4256819b0ee887df600298325331b435859b"
+  }
+}

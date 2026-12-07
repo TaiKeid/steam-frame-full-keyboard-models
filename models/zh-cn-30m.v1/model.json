@@ -1,0 +1,30 @@
+{
+  "id": "zh-cn-30m",
+  "version": 1,
+  "language": "zh-Hans-CN",
+  "input_method": "pinyin",
+  "precision": "Q8_0",
+  "weights": "zh-cn-30m.v1.q8_0.gguf",
+  "vocabulary": "vocab.json",
+  "reading_table": "reading-table.tsv",
+  "settings": "settings.json",
+  "max_candidates": 5,
+  "parameters": 29066752,
+  "sha256": {
+    "LICENSE": "d83c1066d0eb7b414471eff4908a4aefc16204b87ef29feb7047c3d3b92f5916",
+    "MODEL_CARD.md": "fd442c95b601d29aab8d4c18e058605f59ac013d26db45ad3269fe1ef4faa22f",
+    "notices/ATTRIBUTIONS.md": "bce0a11ea257a71ef8524be8a459aab5d7d1b186de304feeb47e2262b2826b23",
+    "notices/MASSIVE-LICENSE.txt": "c2e6ea015269147de02117ebdd91f30ef09831251f5345fa8365273b1db1d435",
+    "notices/MASSIVE-NOTICE.md": "b90534ccd20c6f0e1e5239567af0d150496339542b75a15bfbc3e1e737593ddb",
+    "notices/Unicode-Unihan-LICENSE.txt": "fe5c62b543e287981db198f2acfa0ca732d12591a1024536dc8fd85dacd77104",
+    "notices/phrase-pinyin-data-LICENSE.txt": "89ac55df747e4776088c3e77531ef61b973a1a59dd8e6a4548a58996da9a4f70",
+    "notices/pinyin-data-LICENSE.txt": "9c048697be2502a16e8bcb282d5d465a07295b2def0ffb05a269c5d39dbe1586",
+    "pronunciation.json": "c9286406fb56d2f30f519c6145dd7d744415d9e940b31d7e3a5b083076fce99a",
+    "reading-table-LICENSE.txt": "624f2610fe8ee9e018e40029a2225a322d9cf642a7217dd4f029a673c7d750ce",
+    "reading-table.tsv": "1c4f495df6dff1bc5ad6486620439bccf5d40f5313b066321177f8fabd3be138",
+    "settings.json": "6bef38cdef6902bb588ab71082d73d7741e0d4b9ce04ebb42d821694a5368377",
+    "vocab.json": "9376388cd6a2ae0b54ce97327a47b0899cf7aadf91a0ff354a73395da34e25c8",
+    "zh-cn-30m.v1.q8_0.gguf": "5e733b26a194a4373f44f50c99ffcd2b5ac0c85af57acda34ced56d215167410"
+  },
+  "pronunciation": "pronunciation.json"
+}

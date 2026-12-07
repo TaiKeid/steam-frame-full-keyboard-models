@@ -1,0 +1,81 @@
+Full Keyboard for Steam Frame — Official Project Model License 1.2
+Copyright (c) 2026 TaiKeid and contributors. All rights reserved.
+
+1. Scope
+
+The "Models" are the Full Keyboard model weights supplied under this license,
+including the Simplified Pinyin and Traditional Zhuyin weights. The "Official
+Keyboard" is the Full Keyboard for Steam Frame application maintained by TaiKeid
+in the following canonical source repository:
+
+    https://github.com/TaiKeid/steam-frame-full-keyboard
+
+2. Permitted use
+
+Official use. You may install and run the Models in an official release of the
+Official Keyboard, or obtain the official language packs to build, test, and
+run an unmodified checkout of the canonical repository for your own use.
+
+Contributions. You may obtain the official language packs and use the Models to
+develop, test, and review changes intended for submission to the Official
+Keyboard. You may do this work on a branch or in a fork, and share source code,
+patches, and pull requests under the applicable source-code license, including
+through a public source-only fork. Each contributor may obtain the Models from
+the official channel and test the changes on their own devices. Keep the Models
+and any development builds that use them private.
+
+Personal forks. You may use the Models in your own private fork or modified
+build of the Official Keyboard, including on your own devices, without submitting
+a contribution. This permission applies only while you keep the fork and its
+model-enabled builds private, for your own use, and do not distribute them or
+provide others access to their model functionality.
+
+For each permitted use, you may make the copies of the Models necessary to
+carry it out.
+
+3. Distribution and other uses
+
+Only the rights holder and those expressly authorized in writing to operate the
+Official Keyboard's build or release channels on its behalf may distribute the
+Models, either as build inputs for the Official Keyboard or bundled in its
+official releases. Each distribution must retain this license and the applicable
+third-party notices.
+
+The contribution and personal-use permissions do not authorize you to give
+anyone else the weights or distribute a model-enabled fork or derivative, even
+for free or to a limited group. This includes sharing a modified installer or
+CI artifact, releasing a fork that fetches the Models separately, or operating
+a service that gives others access to the Models through the fork.
+
+Except as expressly permitted by this license, you may not copy, redistribute,
+mirror, sublicense, sell, or serve the Models.
+
+4. No derivative models or distillation
+
+You may not create, use, or distribute a derivative model. For purposes of
+this license, a derivative model includes any model or adapter produced by
+modifying, converting, requantizing, pruning, fine-tuning, or merging any
+part of the Models, or by otherwise transferring their learned behavior to
+another model.
+
+You may not use the Models as a teacher, or use their weights, internal
+representations, scores, suggested text, or candidate rankings to train or
+distill another model. This includes collecting outputs through the keyboard
+or an API to create training examples, preference labels, or synthetic data
+for another model, even if you never access the original weights.
+
+These restrictions apply to private experiments and contribution work as
+well as distributed models. Section 2 permits testing the supplied Models
+in keyboard software, including comparing their suggestions in regression
+tests. It grants no permission to train a model from those suggestions.
+
+5. Other material and rights
+
+The keyboard source code and third-party dictionaries and other materials
+remain governed by their own licenses. You may use the text you type
+or select normally in any use permitted by section 2.
+
+All rights in the Models not expressly granted above are reserved. The
+permissions granted to you under this license terminate if you breach its terms.
+Nothing in this license limits rights that applicable law does not allow the
+rights holder to restrict.
